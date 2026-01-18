@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Безопасный Доступ. Глобальная Свобода.</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#6B46C1',
+            secondary: '#4F46E5',
+            darkBg: '#0F0F0F',
+            cardBg: '#1A1A1A'
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      background-color: #0F0F0F;
+      color: white;
+    }
+    .feature-card {
+      transition: transform 0.3s ease;
+    }
+    .feature-card:hover {
+      transform: translateY(-4px);
+    }
+    .image-placeholder {
+      background: #1E1E1E;
+      color: #9CA3AF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      font-weight: 500;
+      border-radius: 8px;
+      border: 1px solid #374151;
+    }
+    .neon-glow {
+      filter: drop-shadow(0 0 10px rgba(107, 70, 193, 0.7));
+    }
+    .faq-item {
+      transition: background-color 0.2s ease;
+    }
+    .faq-item:hover {
+      background-color: #1E1E1E;
+    }
+  </style>
+</head>
+<body class="font-sans">
+
+  <!-- Header -->
+  <header class="bg-darkBg py-4 px-4 shadow-sm">
+    <div class="container mx-auto flex justify-between items-center">
+      <div class="text-xl font-bold">Cloud Access</div>
+      <nav class="hidden md:flex space-x-6">
+        <a href="#" class="text-gray-300 hover:text-white transition">Главная</a>
+        <a href="#" class="text-gray-300 hover:text-white transition">О нас</a>
+        <a href="#" class="text-gray-300 hover:text-white transition">Отзывы</a>
+        <a href="#" class="text-gray-300 hover:text-white transition">Контакты</a>
+      </nav>
+      <a href="https://t.me/your_bot?start=buy" class="bg-primary hover:bg-purple-700 text-white px-6 py-2 rounded-lg font-medium transition">Получить доступ</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="py-20 px-4">
+    <div class="container mx-auto max-w-6xl">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div class="space-y-6">
+          <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight neon-glow">
+            Безопасный Доступ. Глобальная Свобода.
+          </h1>
+          <p class="text-xl text-gray-300">
+            Получите доступ к заблокированным сервисам через защищённые европейские серверы. Обходите гео-ограничения, пользуйтесь ИИ-инструментами и стримингом без границ. Нулевое логгирование, полная конфиденциальность.
+          </p>
+          <div class="flex gap-4">
+            <a href="#" class="inline-flex items-center bg-primary hover:bg-purple-700 text-white text-lg px-8 py-4 rounded-lg font-medium transition">
+              Подробнее →
+            </a>
+          </div>
+        </div>
+        <div class="relative">
+          <div class="image-placeholder w-full h-80">
+            Неоновая сфера (фиолетово-синяя)
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Grid -->
+  <section class="py-20 px-4">
+    <div class="container mx-auto max-w-6xl">
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="bg-cardBg p-6 rounded-xl border border-gray-700 feature-card">
+          <div class="w-12 h-12 bg-primary rounded-lg flex items-center justify-center mb-4">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-white">
+              <path d="M12 2a7 7 0 0 0-7 7v1h14V9a7 7 0 0 0-7-7z"/>
+              <path d="M12 19v-7"/>
+              <path d="M12 19a2 2 0 0 0 2-2"/>
+              <path d="M12 19a2 2 0 0 0-2-2"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-semibold">Защищённый туннель</h3>
+          <p class="text-gray-400 mt-2">Шифрованное соединение с серверами в ЕС.</p>
+        </div>
+
+        <div class="bg-cardBg p-6 rounded-xl border border-gray-700 feature-card">
+          <div class="w-12 h-12 bg-secondary rounded-lg flex items-center justify-center mb-4">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-white">
+              <path d="M12 2a7 7 0 0 0-7 7v1h14V9a7 7 0 0 0-7-7z"/>
+              <path d="M12 19v-7"/>
+              <path d="M12 19a2 2 0 0 0 2-2"/>
+              <path d="M12 19a2 2 0 0 0-2-2"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-semibold">Готово для ИИ</h3>
+          <p class="text-gray-400 mt-2">Идеально для Grok, ChatGPT, Midjourney.</p>
+        </div>
+
+        <div class="bg-cardBg p-6 rounded-xl border border-gray-700 feature-card">
+          <div class="w-12 h-12 bg-primary rounded-lg flex items-center justify-center mb-4">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-white">
+              <path d="M12 2a7 7 0 0 0-7 7v1h14V9a7 7 0 0 0-7-7z"/>
+              <path d="M12 19v-7"/>
+              <path d="M12 19a2 2 0 0 0 2-2"/>
+              <path d="M12 19a2 2 0 0 0-2-2"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-semibold">Нулевое логгирование</h3>
+          <p class="text-gray-400 mt-2">Мы не храним ваши данные.</p>
+        </div>
+
+        <div class="bg-cardBg p-6 rounded-xl border border-gray-700 feature-card">
+          <div class="w-12 h-12 bg-secondary rounded-lg flex items-center justify-center mb-4">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-white">
+              <path d="M12 2a7 7 0 0 0-7 7v1h14V9a7 7 0 0 0-7-7z"/>
+              <path d="M12 19v-7"/>
+              <path d="M12 19a2 2 0 0 0 2-2"/>
+              <path d="M12 19a2 2 0 0 0-2-2"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-semibold">Присутствие в ЕС</h3>
+          <p class="text-gray-400 mt-2">Выглядите как пользователь из Европы.</p>
+        </div>
+
+        <div class="bg-cardBg p-6 rounded-xl border border-gray-700 feature-card">
+          <div class="w-12 h-12 bg-primary rounded-lg flex items-center justify-center mb-4">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-white">
+              <path d="M12 2a7 7 0 0 0-7 7v1h14V9a7 7 0 0 0-7-7z"/>
+              <path d="M12 19v-7"/>
+              <path d="M12 19a2 2 0 0 0 2-2"/>
+              <path d="M12 19a2 2 0 0 0-2-2"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-semibold">Обход ограничений</h3>
+          <p class="text-gray-400 mt-2">Получите доступ к заблокированному контенту.</p>
+        </div>
+
+        <div class="bg-cardBg p-6 rounded-xl border border-gray-700 feature-card">
+          <div class="w-12 h-12 bg-secondary rounded-lg flex items-center justify-center mb-4">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-white">
+              <path d="M12 2a7 7 0 0 0-7 7v1h14V9a7 7 0 0 0-7-7z"/>
+              <path d="M12 19v-7"/>
+              <path d="M12 19a2 2 0 0 0 2-2"/>
+              <path d="M12 19a2 2 0 0 0-2-2"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-semibold">Удобная оплата</h3>
+          <p class="text-gray-400 mt-2">Оплата в Telegram Stars, без карт.</p>
+        </div>
+
+        <div class="bg-cardBg p-6 rounded-xl border border-gray-700 feature-card">
+          <div class="w-12 h-12 bg-primary rounded-lg flex items-center justify-center mb-4">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-white">
+              <path d="M12 2a7 7 0 0 0-7 7v1h14V9a7 7 0 0 0-7-7z"/>
+              <path d="M12 19v-7"/>
+              <path d="M12 19a2 2 0 0 0 2-2"/>
+              <path d="M12 19a2 2 0 0 0-2-2"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-semibold">Полная приватность</h3>
+          <p class="text-gray-400 mt-2">Ваши данные остаются в секрете.</p>
+        </div>
+
+        <div class="bg-cardBg p-6 rounded-xl border border-gray-700 feature-card">
+          <div class="w-12 h-12 bg-secondary rounded-lg flex items-center justify-center mb-4">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-white">
+              <path d="M12 2a7 7 0 0 0-7 7v1h14V9a7 7 0 0 0-7-7z"/>
+              <path d="M12 19v-7"/>
+              <path d="M12 19a2 2 0 0 0 2-2"/>
+              <path d="M12 19a2 2 0 0 0-2-2"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-semibold">Бесперебойный стриминг</h3>
+          <p class="text-gray-400 mt-2">Смотрите без буферизации и задержек.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Secure Cloud Access -->
+  <section class="py-20 px-4 bg-darkBg">
+    <div class="container mx-auto max-w-6xl">
+      <div class="text-center mb-12">
+        <span class="bg-primary text-white px-4 py-1 rounded-full text-sm font-semibold mb-4">Разблокируйте доступ</span>
+        <h2 class="text-4xl font-bold mb-4">Безопасный Облачный Доступ</h2>
+        <p class="text-xl text-gray-300 mb-8">
+          Мы предлагаем надёжный и защищённый доступ к онлайн-сервисам, недоступным в России. Обходите гео-блокировки и пользуйтесь любимыми платформами с полной приватностью.
+        </p>
+      </div>
+      <div class="grid lg:grid-cols-2 gap-8">
+        <div class="bg-cardBg p-6 rounded-xl border border-gray-700">
+          <div class="image-placeholder w-full h-48 mb-4">
+            Глобус с замком
+          </div>
+          <p class="flex items-start gap-2 text-gray-300">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-primary flex-shrink-0 mt-0.5">
+              <path d="M12 2a7 7 0 0 0-7 7v1h14V9a7 7 0 0 0-7-7z"/><path d="M12 19v-7"/><path d="M12 19a2 2 0 0 0 2-2"/><path d="M12 19a2 2 0 0 0-2-2"/>
+            </svg>
+            Наш сервис создаёт зашифрованный туннель к европейским серверам, позволяя вам обходить ограничения и пользоваться контентом, как будто вы находитесь в ЕС.
+          </p>
+        </div>
+        <div class="bg-cardBg p-6 rounded-xl border border-gray-700">
+          <div class="image-placeholder w-full h-48 mb-4">
+            Сеть серверов
+          </div>
+          <p class="flex items-start gap-2 text-gray-300">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-primary flex-shrink-0 mt-0.5">
+              <path d="M12 2a7 7 0 0 0-7 7v1h14V9a7 7 0 0 0-7-7z"/><path d="M12 19v-7"/><path d="M12 19a2 2 0 0 0 2-2"/><path d="M12 19a2 2 0 0 0-2-2"/>
+            </svg>
+            Мы не сохраняем ваши IP-адреса, историю посещений или трафик. Ваша анонимность — наш приоритет.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bypass Geo-Restrictions -->
+  <section class="py-20 px-4">
+    <div class="container mx-auto max-w-6xl">
+      <div class="text-center mb-12">
+        <span class="bg-secondary text-white px-4 py-1 rounded-full text-sm font-semibold mb-4">Почему мы?</span>
+        <h2 class="text-4xl font-bold mb-4">Легко обходите гео-ограничения</h2>
+        <p class="text-xl text-gray-300 mb-8">
+          Наш сервис обеспечивает защищённое соединение с серверами в ЕС, обходит блокировки и гарантирует анонимность благодаря политике нулевого логгирования.
+        </p>
+      </div>
+      <div class="flex justify-center">
+        <div class="image-placeholder w-full max-w-2xl h-64">
+          Неоновая сфера + «Неограниченный глобальный доступ»
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Key Features -->
+  <section class="py-20 px-4 bg-darkBg">
+    <div class="container mx-auto max-w-6xl">
+      <div class="text-center mb-12">
+        <h2 class="text-4xl font-bold mb-4">Ключевые возможности</h2>
+      </div>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-cardBg p-6 rounded-xl border border-gray-700 feature-card">
+          <div class="w-12 h-12 bg-primary rounded-lg flex items-center justify-center mb-4">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-white">
+              <path d="M12 2a7 7 0 0 0-7 7v1h14V9a7 7 0 0 0-7-7z"/>
+              <path d="M12 19v-7"/>
+              <path d="M12 19a2 2 0 0 0 2-2"/>
+              <path d="M12 19a2 2 0 0 0-2-2"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-semibold">Шифрование данных</h3>
+          <p class="text-gray-400 mt-2">Защита трафика в реальном времени.</p>
+        </div>
+
+        <div class="bg-cardBg p-6 rounded-xl border border-gray-700 feature-card">
+          <div class="w-12 h-12 bg-secondary rounded-lg flex items-center justify-center mb-4">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-white">
+              <path d="M12 2a7 7 0 0 0-7 7v1h14V9a7 7 0 0 0-7-7z"/>
+              <path d="M12 19v-7"/>
+              <path d="M12 19a2 2 0 0 0 2-2"/>
+              <path d="M12 19a2 2 0 0 0-2-2"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-semibold">Скрытие IP</h3>
+          <p class="text-gray-400 mt-2">Ваш реальный IP остаётся скрытым.</p>
+        </div>
+
+        <div class="bg-cardBg p-6 rounded-xl border border-gray-700 feature-card">
+          <div class="w-12 h-12 bg-primary rounded-lg flex items-center justify-center mb-4">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-white">
+              <path d="M12 2a7 7 0 0 0-7 7v1h14V9a7 7 0 0 0-7-7z"/>
+              <path d="M12 19v-7"/>
+              <path d="M12 19a2 2 0 0 0 2-2"/>
+              <path d="M12 19a2 2 0 0 0-2-2"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-semibold">Нулевые логи</h3>
+          <p class="text-gray-400 mt-2">Полная анонимность без записей.</p>
+        </div>
+
+        <div class="bg-cardBg p-6 rounded-xl border border-gray-700 feature-card">
+          <div class="w-12 h-12 bg-secondary rounded-lg flex items-center justify-center mb-4">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-white">
+              <path d="M12 2a7 7 0 0 0-7 7v1h14V9a7 7 0 0 0-7-7z"/>
+              <path d="M12 19v-7"/>
+              <path d="M12 19a2 2 0 0 0 2-2"/>
+              <path d="M12 19a2 2 0 0 0-2-2"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-semibold">Серверы в ЕС</h3>
+          <p class="text-gray-400 mt-2">Стабильное и быстрое подключение.</p>
+        </div>
+
+        <div class="bg-cardBg p-6 rounded-xl border border-gray-700 feature-card">
+          <div class="w-12 h-12 bg-primary rounded-lg flex items-center justify-center mb-4">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-white">
+              <path d="M12 2a7 7 0 0 0-7 7v1h14V9a7 7 0 0 0-7-7z"/>
+              <path d="M12 19v-7"/>
+              <path d="M12 19a2 2 0 0 0 2-2"/>
+              <path d="M12 19a2 2 0 0 0-2-2"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-semibold">Простая настройка</h3>
+          <p class="text-gray-400 mt-2">Готово к работе за пару минут.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Uninterrupted Global Access -->
+  <section class="py-20 px-4">
+    <div class="container mx-auto max-w-6xl">
+      <div class="text-center mb-12">
+        <span class="bg-secondary text-white px-4 py-1 rounded-full text-sm font-semibold mb-4">Преимущества</span>
+        <h2 class="text-4xl font-bold mb-4">Непрерывный глобальный доступ</h2>
+        <p class="text-xl text-gray-300 mb-8">
+          Доступ к заблокированному контенту не должен быть сложным. Наш сервис обеспечивает простой и надёжный способ обходить ограничения и пользоваться интернетом без границ.
+        </p>
+      </div>
+      <div class="grid md:grid-cols-2 gap-8">
+        <div class="bg-cardBg p-6 rounded-xl border border-gray-700 feature-card">
+          <div class="w-12 h-12 bg-primary rounded-lg flex items-center justify-center mb-4">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-white">
+              <path d="M12 2a7 7 0 0 0-7 7v1h14V9a7 7 0 0 0-7-7z"/>
+              <path d="M12 19v-7"/>
+              <path d="M12 19a2 2 0 0 0 2-2"/>
+              <path d="M12 19a2 2 0 0 0-2-2"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-semibold">Безопасное соединение</h3>
+          <p class="text-gray-400 mt-2">
+            Зашифрованный туннель к серверам в ЕС защищает ваши данные и обеспечивает анонимность при обходе ограничений.
+          </p>
+        </div>
+
+        <div class="bg-cardBg p-6 rounded-xl border border-gray-700 feature-card">
+          <div class="w-12 h-12 bg-secondary rounded-lg flex items-center justify-center mb-4">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-white">
+              <path d="M12 2a7 7 0 0 0-7 7v1h14V9a7 7 0 0 0-7-7z"/>
+              <path d="M12 19v-7"/>
+              <path d="M12 19a2 2 0 0 0 2-2"/>
+              <path d="M12 19a2 2 0 0 0-2-2"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-semibold">Полная анонимность</h3>
+          <p class="text-gray-400 mt-2">
+            Политика нулевого логгирования гарантирует приватность: мы не храним ваш IP, трафик или историю.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seamless Streaming -->
+  <section class="py-20 px-4 bg-darkBg">
+    <div class="container mx-auto max-w-6xl">
+      <div class="text-center mb-12">
+        <span class="bg-primary text-white px-4 py-1 rounded-full text-sm font-semibold mb-4">Без буферизации</span>
+        <h2 class="text-4xl font-bold mb-4">Наслаждайтесь стримингом без задержек</h2>
+        <p class="text-xl text-gray-300 mb-8">
+          Наш сервис оптимизирован для бесперебойного доступа к стриминговым платформам — смотрите любимые шоу и фильмы без буферизации.
+        </p>
+      </div>
+      <div class="flex justify-center">
+        <div class="image-placeholder w-full max-w-2xl h-64">
+          Неоновая воронка (фиолетово-синяя)
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Отзывы -->
+  <section class="py-20 px-4">
+    <div class="container mx-auto max-w-6xl">
+      <div class="text-center mb-12">
+        <span class="bg-secondary text-white px-4 py-1 rounded-full text-sm font-semibold mb-4">Отзывы пользователей</span>
+        <h2 class="text-4xl font-bold mb-4">Реальные истории пользователей</h2>
+        <p class="text-xl text-gray-300 mb-8">
+          Узнайте, как наши пользователи получают доступ к глобальному контенту легко и безопасно.
+        </p>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-cardBg p-6 rounded-xl border border-gray-700">
+          <div class="flex items-center gap-4 mb-4">
+            <div class="w-10 h-10 rounded-full bg-gray-700 flex items-center justify-center text-white font-medium">А</div>
+            <div>
+              <div class="font-semibold">Алексей К.</div>
+              <div class="text-gray-400 text-sm">Энтузиаст ИИ</div>
+            </div>
+          </div>
+          <p class="text-gray-300">
+            Не мог получить доступ к ChatGPT и Midjourney из России. Теперь всё работает стабильно! Оплата через Telegram Stars — очень удобно.
+          </p>
+        </div>
+
+        <div class="bg-cardBg p-6 rounded-xl border border-gray-700">
+          <div class="flex items-center gap-4 mb-4">
+            <div class="w-10 h-10 rounded-full bg-gray-700 flex items-center justify-center text-white font-medium">Д</div>
+            <div>
+              <div class="font-semibold">Дмитрий П.</div>
+              <div class="text-gray-400 text-sm">Разработчик ПО</div>
+            </div>
+          </div>
+          <p class="text-gray-300">
+            Нужен был доступ к GitHub Copilot. Сервис работает без сбоев, а главное — мои данные в безопасности благодаря нулевому логгированию.
+          </p>
+        </div>
+
+        <div class="bg-cardBg p-6 rounded-xl border border-gray-700">
+          <div class="flex items-center gap-4 mb-4">
+            <div class="w-10 h-10 rounded-full bg-gray-700 flex items-center justify-center text-white font-medium">М</div>
+            <div>
+              <div class="font-semibold">Мария С.</div>
+              <div class="text-gray-400 text-sm">Любительница стриминга</div>
+            </div>
+          </div>
+          <p class="text-gray-300">
+            Наконец-то могу смотреть сериалы, недоступные в моём регионе. Стриминг идёт без буферизации. И платить звёздочками — круто!
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="py-20 px-4 bg-darkBg">
+    <div class="container mx-auto max-w-6xl">
+      <div class="text-center mb-12">
+        <h2 class="text-4xl font-bold mb-4">Часто задаваемые вопросы</h2>
+      </div>
+      <div class="space-y-4">
+        <div class="bg-cardBg p-4 rounded-xl border border-gray-700 faq-item">
+          <h3 class="text-xl font-semibold">Как вы обеспечиваете мою приватность?</h3>
+        </div>
+        <div class="bg-cardBg p-4 rounded-xl border border-gray-700 faq-item">
+          <h3 class="text-xl font-semibold">Какие способы оплаты доступны?</h3>
+        </div>
+        <div class="bg-cardBg p-4 rounded-xl border border-gray-700 faq-item">
+          <h3 class="text-xl font-semibold">Из каких стран я могу «выходить»?</h3>
+        </div>
+        <div class="bg-cardBg p-4 rounded-xl border border-gray-700 faq-item">
+          <h3 class="text-xl font-semibold">Можно ли использовать сервис для стриминга?</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-20 px-4">
+    <div class="container mx-auto max-w-6xl">
+      <div class="text-center mb-12">
+        <span class="bg-primary text-white px-4 py-1 rounded-full text-sm font-semibold mb-4">Готовы начать?</span>
+        <h2 class="text-4xl font-bold mb-4">Начните безопасный сёрфинг</h2>
+        <p class="text-xl text-gray-300 mb-8">
+          Получите защищённый и анонимный доступ к глобальному контенту уже сегодня!
+        </p>
+      </div>
+      <div class="flex justify-center">
+        <div class="image-placeholder w-full max-w-2xl h-64">
+          Неоновая сетка (фиолетово-синяя)
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-darkBg text-white py-16 px-4">
+    <div class="container mx-auto">
+      <div class="grid md:grid-cols-4 gap-8 mb-12">
+        <div>
+          <h3 class="font-semibold text-lg mb-4">Secure Access</h3>
+          <ul class="space-y-2 text-gray-400">
+            <li><a href="#" class="hover:text-white transition">Возможности</a></li>
+            <li><a href="#" class="hover:text-white transition">Тарифы</a></li>
+            <li><a href="#" class="hover:text-white transition">FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-semibold text-lg mb-4">Компания</h3>
+          <ul class="space-y-2 text-gray-400">
+            <li><a href="#" class="hover:text-white transition">Продукт</a></li>
+            <li><a href="#" class="hover:text-white transition">Отзывы</a></li>
+            <li><a href="#" class="hover:text-white transition">О нас</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-semibold text-lg mb-4">Соцсети</h3>
+          <ul class="space-y-2 text-gray-400">
+            <li><a href="#" class="hover:text-white transition">Telegram</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-semibold text-lg mb-4">Подписка</h3>
+          <p class="text-gray-400 mb-4">Будьте в курсе обновлений.</p>
+          <div class="flex gap-2">
+            <input type="email" placeholder="Ваш email" class="bg-cardBg text-white px-4 py-2 rounded-lg flex-1" />
+            <button class="bg-primary hover:bg-purple-700 text-white px-4 py-2 rounded-lg font-medium transition">Подписаться</button>
+          </div>
+        </div>
+      </div>
+      <div class="border-t border-gray-800 pt-8 text-center text-gray-400 text-sm">
+        © 2026 Cloud Access. Все права защищены.
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
